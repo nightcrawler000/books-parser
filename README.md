@@ -82,18 +82,21 @@ pip install -r requirements.txt
 #### Windows:
 
 ```bash
+cd src
 python main.py --max_price 50 --pages 3
 ```
 
 or
 
 ```bash
+cd src
 py main.py --max_price 50 --pages 3
 ```
 
 #### Linux / Mac:
 
 ```bash
+cd src
 python3 main.py --max_price 50 --pages 3
 ```
 
