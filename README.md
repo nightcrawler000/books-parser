@@ -39,7 +39,6 @@ The project extracts key information across multiple pages and exports it into a
 
 ## 📁 Project Structure (recommended)
 book-scraper/
-│
 ├── main.py
 ├── parsing.py
 ├── requirements.txt
