@@ -1,80 +1,111 @@
 # 📚 Book Scraper & Data Extractor
 
-A Python-based web scraping tool that collects structured book data from [Books to Scrape](https://books.toscrape.com/).  
-The project extracts key information across multiple pages and exports it into a formatted Excel file for analysis.
+A Python-based web scraping tool that collects structured book data from https://books.toscrape.com/.
+
+The script parses multiple pages, extracts key information, and exports it into a formatted Excel file.
 
 ---
 
 ## 🚀 Features
 
-- Scrapes multiple pages (pagination support)
-- Extracts:
-  - Book title
-  - Price
-  - Rating (converted to numeric format)
-  - Product URL
-  - Short description (first sentence)
-- Filters books by maximum price
-- CLI-based configuration
-- Exports data to a formatted Excel file
-- Automatically adjusts column width and text wrapping
+* Pagination support (multiple pages scraping)
+* Extracts:
 
+  * Title
+  * Price
+  * Rating (converted to numeric)
+  * Product link
+  * Short description (first sentence)
+* Price filtering via CLI
+* Excel export with formatting (column width + wrapping)
 
 ---
 
-# 📷 Example Output
+## 📷 Example Output
 
-<img width="1795" height="522" alt="parcer_work_expl" src="https://github.com/user-attachments/assets/e6ec8853-5be5-46c8-88eb-de6503c0e126" />
+<img width="1795" height="522" alt="parser_output" src="https://github.com/user-attachments/assets/e6ec8853-5be5-46c8-88eb-de6503c0e126" />
 
+---
 
 ## 🛠 Tech Stack
 
-- Python 3
-- requests
-- BeautifulSoup4
-- pandas
-- openpyxl
+* Python 3
+* requests
+* BeautifulSoup4
+* pandas
+* openpyxl
 
 ---
 
-## 📁 Project Structure (recommended)
-book-scraper/
-├── main.py
-├── parsing.py
-├── requirements.txt
-├── products.xlsx
-└── README.md
+## 📁 Project Structure
 
+- book-scraper/
+  - src/
+    - main.py
+    - parsing.py
+    - export.py
+  - utils.py
+  - requirements.txt
+  - README.md
+ 
+    
+
+## ⚙️ CLI Arguments
+
+* `--max_price` → filter books by price
+* `--pages` → number of pages to scrape
+
+---
 
 ## ⚙️ How to Run
 
-⚙️ How to Run (Windows / Linux / Mac)
-# 1. Clone repository
-Windows / Linux / Mac the same:
-git clone https://github.com/your-username/book-scraper.git
-cd book-scraper
+### 1. Clone repository
 
-# 2. Install dependencies
+```bash
+git clone https://github.com/nightcrawler000/books-parser.git
+cd books-parser
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-# 3. Run script
-Windows (PowerShell / CMD):
+---
+
+### 3. Run script
+
+#### Windows:
+
+```bash
 python main.py --max_price 50 --pages 3
+```
 
-# OR (sometimes Windows uses this):
+or
 
+```bash
 py main.py --max_price 50 --pages 3
+```
 
-Linux / Mac:
+#### Linux / Mac:
+
+```bash
 python3 main.py --max_price 50 --pages 3
+```
 
-
+---
 
 ## 📌 Notes
 
-This project is intended for educational purposes and demonstrates:
+* Some books may not contain descriptions → `None` is expected
+* Website is static → no JavaScript required
+* Output file (`products.xlsx`) will be created in the project folder
 
-Web scraping techniques
-Data extraction and transformation
-Basic CLI tooling in Python
-Exporting structured data to Excel
+---
+
+## ⚠️ Disclaimer
+
+This project is for educational purposes only.
