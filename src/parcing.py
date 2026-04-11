@@ -65,9 +65,7 @@ def parcing(pages , max_price , headers):
                 pr_soup = BS(product_page.content , "html.parser")
 
                 desc_block = pr_soup.find("div", id="product_description")
-                rate_block = pr_soup.find("p" , class_="star-rating")["class"]
 
-        
                 if desc_block:
                     desc_tag = desc_block.find_next_sibling("p")
             
@@ -82,9 +80,11 @@ def parcing(pages , max_price , headers):
 
                         desc = desc[:cnt]
 
-                if rate_block:
-                    rate_word = rate_block[1]
-                    rate = digits.get(rate_word , 0)
+                rate_tag = pr_soup.find("p", class_="star-rating")
+
+                if rate_tag:
+                    rate_word = rate_tag["class"][1]
+                    rate = digits.get(rate_word, 0)
 
 
             data.append({
