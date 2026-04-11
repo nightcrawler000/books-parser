@@ -55,6 +55,12 @@ The script parses multiple pages, extracts key information, and exports it into 
 * `--max_price` → filter books by price
 * `--pages` → number of pages to scrape
 
+### Example CLI usage
+
+```bash
+python main.py --max_price 50 --pages 2
+```
+
 ---
 
 ## ⚙️ How to Run
