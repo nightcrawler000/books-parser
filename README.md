@@ -62,6 +62,7 @@ The script parses multiple pages, extracts key information, and exports it into 
 ### 1. Clone repository
 
 ```bash
+cd Desktop #(optionally you may select path whatever you want)
 git clone https://github.com/nightcrawler000/books-parser.git
 cd books-parser
 ```
