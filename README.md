@@ -41,9 +41,7 @@ The project extracts key information across multiple pages and exports it into a
 book-scraper/
 │
 ├── main.py
-├── scraper.py
-├── parser.py
-├── utils.py
+├── parsing.py
 ├── requirements.txt
 ├── products.xlsx
 └── README.md
