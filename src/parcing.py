@@ -57,7 +57,7 @@ def parcing(pages , max_price , headers):
 
 
             desc = None
-            rate = None
+            rate = 0
 
             if price < max_price:
 
