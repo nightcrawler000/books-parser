@@ -34,12 +34,17 @@ session.headers.update(headers)
 
 def parcing(pages , max_price , headers):
     for page in range(1 , pages + 1):
+        print(f"Parsing page {page}...")
         data = []
         url = f"https://books.toscrape.com/catalogue/page-{page}.html"
 
 
-        response = session.get(url , timeout=10)
-        response.raise_for_status()
+        try:
+            response = session.get(url, timeout=10)
+            response.raise_for_status()
+        except requests.exceptions.RequestException:
+            print("Connection error")
+            continue
 
             
         soup = BS(response.content , "html.parser")
